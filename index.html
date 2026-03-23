@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"
+
+<head>
+	<meta charset="UTF-8">
+	<title>Pizza by the Slice</title>
+</head>
+
+<body>
+
+	<header>
+	<h3>PIZZA by the SLICE</h3>
+	</header>
+
+	<section>
+	
+	</section>
+
+
+	<section>
+		<!-- Personal Details -->
+
+		<div>
+		<h4>Personal Details</h4>	
+		</div>
+
+		<div>
+		<label for="name">Fullname</label>
+		<input type="text" id="name" name="name" placeholder="Enter your fullname" required>
+		</div>
+
+		<div>
+			<label for="email">Email</label>
+			<input type="email" id="email" name="email" placeholder="Enter your email here" required>
+		</div>
+
+		<div>
+			<label for="phone">Phone Number</label>
+			<input type="tel" id="phone" name="phone" pattern="[0-9]{7,11}" placeholder="Enter your phone number here" required>
+		</div>
+
+		<div>
+			<label for="age">Age</label>
+			<input type="number" id="age" name="age" min="13" max="99" required>
+		</div>
+
+	</section>
+
+
+	<section>
+	<!-- Build Your Pizza -->
+		<div>
+			<h4>Build Your Pizza</h4>
+		</div>
+
+
+		<div>
+		<label>Select your Pizza Size:</label><br>
+		<label><input type="radio" name="size" value="small">Small</label>
+		<label><input type="radio" name="size" value="medium" checked>Medium</label>
+		<label><input type="radio" name="size" value="small">Small</label>
+		<label><input type="radio" name="size" value="small">Small</label>
+
+		</div>
+
+		<div>
+		<label for="crust">Select Crust Type:</label>
+		<select id="crust" name="cars">
+		<option value="" disabled selected>-- Choose a crust --</option>
+		<option value="thin">Thin</option>
+  		<option value="thick">Thick</option>
+  		<option value="stuffed">Stuffed</option>
+  		<option value="glutten-free">Gluten-Free</option>
+		</select>
+		</div>
+
+		<div>
+		<label for="sauce">Select your sauce:</label>
+		<select id="sauce" name="sauce">
+			<option value="" disabled selected>-- Choose a sauce --</option>
+			<optgroup label="Classic">
+  			<option value="volvo">Volvo</option>
+  			<option value="saab">Saab</option>
+			</optgroup>
+  			<optgroup label="Special">
+  			<option value="pesto">Pesto</option>
+  			<option value="barbecue">Barbecue</option>
+			</optgroup>
+		</select>
+
+		<br>
+		<label>Select Toppings:</label>
+		</div>
+		<label><input type="checkbox" disabled checked>Cheese</label>
+		<label><input type="checkbox"name="topping-pepperoni" >Pepperoni</label>
+		<label><input type="checkbox"name="topping-mushrooms" >Mushrooms</label>
+		<label><input type="checkbox"name="topping-onions" >Onions</label>
+		<label><input type="checkbox"name="topping-bell-pepper" >Bell Pepper</label>
+		<label><input type="checkbox"name="topping-olives" >Olives</label>
+		<label><input type="checkbox"name="topping-bacon" >Bacon</label>
+		<label title="Warning: Pineapple on pizza is controversial!"><input type="checkbox"name="topping-pineapple" >Pineapple</label>	
+
+	
+		</div>
+	</section>
+
+
+	<section>
+	<!-- Deliery Method -->
+	<div>
+			<h4>Delivery Method</h4>
+	</div>
+	
+	<div>
+	<label><input type="radio" name="method" value="home-delivery">Home Delivery</label>
+	<label><input type="radio" name="method" value="store-pickup">Store Pickup</label>
+	</div>
+	</section>
+
+
+	<section>
+	<!-- Payment Details -->
+
+	<div>
+			<h4>Delivery Method</h4>
+	</div>
+
+	<div>
+		<label for="payment">Payment Method:</label>
+		<select id="payment" name="payment">
+		<option value="" disabled selected>-- Select Payment --</option>
+		<option value="credit-card">Credit Card</option>
+  		<option value="gcash">GCash</option>
+  		<option value="cash-on-delivery">Cash on Delivry</option>
+		</select>
+		</div>
+
+		<div>
+		<label for="card">Card Number (Required for Credit Card only):</label>
+		<input type="tel" id="phone" name="phone" pattern="[0-9]{7,11}" placeholder="1234567890123456" required>
+		</div>
+
+	</section>
+
+
+	<div>
+		<button type="submit">Place my Order</button>
+		<button type="reset">Start Over</button>
+	
+	</div>
+
+</body>
+
+
+
+
+
+
+
+
+</html>
